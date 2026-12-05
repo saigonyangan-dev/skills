@@ -1,0 +1,10 @@
+# Original SKILL.md frontmatter (plus pack metadata), removed so DSH lists only ui-design-workflow.
+name: product-design
+description: Specifies interaction choices, action scope, reversibility, recovery, and reachable states. Use when asked to "design the flow", "should delete be undoable", "choose the control", or "review this product decision".
+metadata:
+  upstream: "https://github.com/mblode/agent-skills"
+  upstream-path: "skills/product-design"
+  upstream-commit: "5baae5b03687d64174fee6506d392726a5a6d8f4"
+  license: "MIT"
+  pack: "dsh-ui-design-skills"
+  adapted: "frontmatter metadata added by pack; body unchanged"

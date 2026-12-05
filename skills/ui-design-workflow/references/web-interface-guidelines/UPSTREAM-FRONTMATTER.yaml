@@ -1,0 +1,11 @@
+# Original SKILL.md frontmatter (plus pack metadata), removed so DSH lists only ui-design-workflow.
+name: web-interface-guidelines
+description: "Review UI code for Vercel Web Interface Guidelines compliance. Use when reviewing or auditing UI code, components, pages or a diff against Vercel's Web Interface Guidelines (accessibility, focus, forms, animation, typography, layout, content, performance, dark mode, i18n), or as the final checklist before shipping a UI."
+argument-hint: "<file-or-pattern>"
+metadata:
+  upstream: "https://github.com/vercel-labs/web-interface-guidelines"
+  upstream-path: "command.md"
+  upstream-commit: "434b7f91364665f2f733b310ec54809bf8f37937"
+  license: "MIT"
+  pack: "dsh-ui-design-skills"
+  adapted: "upstream slash command wrapped as a skill: name/description added, DSH note prepended; rules text unchanged"

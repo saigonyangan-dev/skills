@@ -1,0 +1,10 @@
+# Original SKILL.md frontmatter (plus pack metadata), removed so DSH lists only ui-design-workflow.
+name: ui-design
+description: Designs and builds React/Next/Tailwind UI, audits visual and interaction defects, and stress-tests components with worst-case data. Use when asked to "build a landing page", "extract our design system", "add dark mode", "make this responsive", "remove UI slop", "audit this component", "stress-test this component", "break this UI", or "show me the worst case".
+metadata:
+  upstream: "https://github.com/mblode/agent-skills"
+  upstream-path: "skills/ui-design"
+  upstream-commit: "5baae5b03687d64174fee6506d392726a5a6d8f4"
+  license: "MIT"
+  pack: "dsh-ui-design-skills"
+  adapted: "frontmatter metadata added by pack; body unchanged"

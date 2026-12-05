@@ -1,0 +1,10 @@
+# Original SKILL.md frontmatter (plus pack metadata), removed so DSH lists only ui-design-workflow.
+name: ui-animation
+description: Builds, reviews, and measures UI motion, including springs, gestures, scroll effects, curve fitting from recordings, and sparse interface sound. Use when asked to "add animation", "match this easing", "reverse engineer this motion", "add a click sound", or find animation opportunities.
+metadata:
+  upstream: "https://github.com/mblode/agent-skills"
+  upstream-path: "skills/ui-animation"
+  upstream-commit: "5baae5b03687d64174fee6506d392726a5a6d8f4"
+  license: "MIT"
+  pack: "dsh-ui-design-skills"
+  adapted: "frontmatter metadata added by pack; body unchanged"

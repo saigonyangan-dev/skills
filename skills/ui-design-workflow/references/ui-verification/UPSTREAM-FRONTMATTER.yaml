@@ -1,0 +1,11 @@
+# Original SKILL.md frontmatter (plus pack metadata), removed so DSH lists only ui-design-workflow.
+name: ui-verification
+description: Runs scoped browser probes for focus, hit targets, overflow, themes, request failures, and performance attribution, with evidence linked to UI rule IDs, plus an exploratory pass that uses a finished feature like a real user. Use when asked to "verify this in the browser", "reproduce this UI finding", "re-measure after the UI fix", "review before and after screenshots", or "try to break this feature".
+compatibility: Requires access to the target app and browser automation. Bundled JavaScript recipes use the Playwright page API.
+metadata:
+  upstream: "https://github.com/mblode/agent-skills"
+  upstream-path: "skills/ui-verification"
+  upstream-commit: "5baae5b03687d64174fee6506d392726a5a6d8f4"
+  license: "MIT"
+  pack: "dsh-ui-design-skills"
+  adapted: "frontmatter metadata added by pack; body unchanged"
