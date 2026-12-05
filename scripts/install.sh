@@ -108,7 +108,7 @@ download_repo() {
   zip="$work/repo.zip"
   extract="$work/extract"
   mkdir -p "$extract"
-  echo "Downloading ${ZIP_URL}"
+  echo "Downloading ${ZIP_URL}" >&2
   if command -v curl >/dev/null 2>&1; then
     curl -fsSL "$ZIP_URL" -o "$zip"
   elif command -v wget >/dev/null 2>&1; then
